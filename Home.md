@@ -12,4 +12,6 @@ So you choose wich tag ou prefer ; if you like the pokemon, it's hype for instan
 
 The project starts on chapter 7 from the ebook.
 
+Don't forget to install node, npm and typings !
+
 Have Fun with it.
